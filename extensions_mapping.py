@@ -1,0 +1,52 @@
+extensions_mappings = {
+    'txt': 'Text Documents',
+    'doc': 'Text Documents',
+    'docx': 'Text Documents',
+    'pdf': 'Text Documents',
+    'rtf': 'Text Documents',
+    'odt': 'Text Documents',
+    'wpd': 'Text Documents',
+
+    'jpg': 'Images and Graphics',
+    'jpeg': 'Images and Graphics',
+    'png': 'Images and Graphics',
+    'gif': 'Images and Graphics',
+    'bmp': 'Images and Graphics',
+    'psd': 'Images and Graphics',
+    'tif': 'Images and Graphics',
+    'tiff': 'Images and Graphics',
+    'svg': 'Images and Graphics',
+
+    'mp3': 'Video and Audio',
+    'wav': 'Video and Audio',
+    'mp4': 'Video and Audio',
+    'avi': 'Video and Audio',
+    'mov': 'Video and Audio',
+    'flv': 'Video and Audio',
+    'wma': 'Video and Audio',
+
+    'csv': 'Data and Spreadsheets',
+    'xls': 'Data and Spreadsheets',
+    'xlsx': 'Data and Spreadsheets',
+    'sql': 'Data and Spreadsheets',
+    'mbd': 'Data and Spreadsheets',
+    'accdb': 'Data and Spreadsheets',
+    'dbf': 'Data and Spreadsheets',
+
+    'zip': 'Archives and Compressed Files',
+    'rar': 'Archives and Compressed Files',
+    '7z': 'Archives and Compressed Files',
+    'tar': 'Archives and Compressed Files',
+    'gz': 'Archives and Compressed Files',
+
+    'exe': 'System and Executable Files',
+    'bat': 'System and Executable Files',
+    'dll': 'System and Executable Files',
+    'sys': 'System and Executable Files',
+
+    'html': 'Web Files',
+    'htm': 'Web Files',
+    'css': 'Web Files',
+    'js': 'Web Files',
+    'php': 'Web Files'
+}
